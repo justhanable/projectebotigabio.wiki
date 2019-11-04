@@ -1,1 +1,1 @@
-Primer commit: El projecte està creat com a Maven project seguint l'arquitectura Spring mvc i integrant les dependències necessàries per treballar amb Hibernate. Si s'executa l'aplicació es mostra una versió preliminar de la Home de la botiga.
+El projecte està creat com a Maven project seguint l'arquitectura Spring mvc i integrant les dependències necessàries per treballar amb Hibernate. Si s'executa l'aplicació es mostra al navegador web la página de la Home de la botiga. Faltan implementar funcionalitats.
